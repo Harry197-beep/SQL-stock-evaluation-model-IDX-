@@ -1,0 +1,11 @@
+# Database connection tools (Updated to allow newer versions with Python 3.13 support)
+psycopg2-binary>=2.9.10
+SQLAlchemy>=2.0.30
+
+# Data fetching and manipulation
+yfinance>=0.2.40
+pandas>=2.2.2
+
+# Environment variable management
+python-dotenv>=1.0.1
+streamlit>=1.35.0
